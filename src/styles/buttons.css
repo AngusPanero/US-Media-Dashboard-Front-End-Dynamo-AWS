@@ -1,0 +1,27 @@
+.btn {
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.15s ease;
+}
+
+.btn-violet {
+    background: #8e2de2;
+    color: white;
+}
+
+.btn-violet:hover {
+    background: #6a1bb4;
+}
+
+.btn-danger {
+    background: #d62828;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #a31313;
+}

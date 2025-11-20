@@ -1,0 +1,20 @@
+.card {
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin: 1.5rem auto;
+    backdrop-filter: blur(10px);
+    color: white;
+    width: 50%;
+    max-width: 600px;
+}
+
+.campaign-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.campaign-item:last-child {
+    border-bottom: none;
+}
